@@ -1,0 +1,36 @@
+House-Brokerage-System/
+├── assets/               # Static assets
+│   ├── css/              # Stylesheets
+│   │   ├── custom.css    # Custom styles
+│   ├── js/               # JavaScript files
+│   │   ├── main.js       # Main JS
+│   │   ├── validation.js # Form validation
+│   ├── images/           # Property images, etc.
+├── config/               # Configuration files
+│   ├── database.php      # MySQL connection
+│   ├── config.php        # General settings
+├── admin/                # Admin panel
+│   ├── index.php         # Admin dashboard
+│   ├── manage-users.php  # Manage users
+│   ├── manage-properties.php # Manage properties
+├── users/                # User-specific pages
+│   ├── dashboard.php     # User dashboard
+│   ├── profile.php       # Edit profile
+│   ├── my-listings.php   # Manage listings
+├── properties/           # Property-related pages
+│   ├── view.php          # View property details
+│   ├── search.php        # Property search
+│   ├── add.php           # Add property
+│   ├── edit.php          # Edit property
+│   ├── delete.php        # Delete property
+├── pages/                # Static pages
+│   ├── about.php         # About Us
+│   ├── contact.php       # Contact Us
+├── auth/                 # Authentication
+│   ├── register.php      # Registration
+│   ├── login.php         # Login
+│   ├── logout.php        # Logout
+│   ├── forgot-password.php # Password recovery
+├── database/             # Database scripts
+│   ├── schema.sql        # MySQL schema
+├── index.php             # Homepage
